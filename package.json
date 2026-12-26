@@ -7,9 +7,9 @@
     "start": "bun run dist/index.js"
   },
   "dependencies": {
-    "@octokit/webhooks": "^14.0.0",
+    "@octokit/webhooks": "^14.4.0",
     "elysia": "latest",
-    "elysia-rate-limit": "^4.4.0"
+    "elysia-rate-limit": "^4.6.3"
   },
   "devDependencies": {
     "bun-types": "latest"
